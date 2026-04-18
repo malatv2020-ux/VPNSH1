@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "123952903634",
+    "project_id": "vpn-7972a",
+    "storage_bucket": "vpn-7972a.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:123952903634:android:2b07dc3cb12dfbd0c6040b",
+        "android_client_info": {
+          "package_name": "com.app.fast.vpn"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "123952903634-7s2mjgmokh0o45p1ng5kufuboaj8v8vj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDTc8nzkLO3OKd3Cq8bfixzkLCpaQpdbyk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "123952903634-7s2mjgmokh0o45p1ng5kufuboaj8v8vj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
